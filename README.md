@@ -240,3 +240,5 @@ src/
 - 작업 내용은 상세히 공유합니다.
 
 
+## 시연영상
+https://youtu.be/mhZT-iZ_WFY
